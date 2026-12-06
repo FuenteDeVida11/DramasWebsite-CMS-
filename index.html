@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta
+      name="description"
+      content="Ministerio de Dramas Rescate de la iglesia Fuente de Vida."
+    />
+    <title>Rescate | Ministerio de Dramas</title>
+    <link rel="icon" href="assets/images/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Karla:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="nav-brand" href="index.html" aria-label="Inicio de Rescate">
+        <img src="assets/images/logo.png" alt="Logo Fuente de Vida" width="48" height="48" />
+      </a>
+      <ul class="nav-links">
+        <li><a data-nav="home" href="index.html">Inicio</a></li>
+        <li><a data-nav="drama" href="#dramas">Dramas</a></li>
+        <li><a data-nav="wardrobe" href="vestuario.html">Vestuario</a></li>
+        <li><a data-nav="participation" href="participacion.html">Mi participación</a></li>
+      </ul>
+      <button
+        class="menu-button"
+        id="menuButton"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="menuOverlay"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+    <div
+      class="menu-overlay"
+      id="menuOverlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menú principal"
+      aria-hidden="true"
+      inert
+    >
+      <div class="menu-overlay-header">
+        <a href="index.html" aria-label="Inicio de Rescate">
+          <img src="assets/images/logo.png" alt="Logo Fuente de Vida" width="52" height="52" />
+        </a>
+        <button class="menu-close" id="menuClose" type="button" aria-label="Cerrar menú">×</button>
+      </div>
+      <div class="menu-overlay-content">
+        <p class="eyebrow">Ministerio de Dramas</p>
+        <a href="index.html">Inicio</a>
+        <a href="#dramas">Dramas</a>
+        <a href="vestuario.html">Vestuario</a>
+        <a href="participacion.html">Mi participación</a>
+      </div>
+    </div>
+
+    <main id="main">
+      <header class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-media" id="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <button
+          class="hero-audio-toggle"
+          id="hero-audio-toggle"
+          type="button"
+          aria-label="Activar audio del video"
+          hidden
+        >
+          <span aria-hidden="true">♪</span>
+          <span class="hero-audio-label">Activar audio</span>
+        </button>
+      </header>
+
+      <section class="hero-intro" aria-labelledby="hero-title">
+        <div class="container">
+          <p class="eyebrow" id="hero-event"></p>
+          <h1 id="hero-title">Rescate</h1>
+          <p id="hero-subtitle">Ministerio de Dramas de Fuente de Vida</p>
+        </div>
+      </section>
+
+      <section class="section" id="ensayos" aria-labelledby="ensayos-title">
+        <div class="container">
+          <p class="eyebrow">Esta semana</p>
+          <h2 id="ensayos-title">Ensayos de esta semana</h2>
+          <div class="divider"></div>
+          <div class="rehearsal-grid" id="rehearsal-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="dramas" aria-labelledby="dramas-title">
+        <div class="container">
+          <p class="eyebrow">Programa</p>
+          <h2 id="dramas-title">Dramas</h2>
+          <div class="divider"></div>
+          <p id="program-intro"></p>
+          <div class="drama-grid" id="drama-list" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <img src="assets/images/logo.png" alt="" width="64" height="64" loading="lazy" />
+        <strong>Fuente de Vida</strong>
+        <p>Ministerio de Dramas · Rescate · Madison, WI</p>
+        <a href="https://fuentedevidawi.com/" target="_blank" rel="noopener noreferrer">Visitar la iglesia</a>
+      </div>
+    </footer>
+    <div class="page-message" id="page-message" role="alert" hidden></div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
