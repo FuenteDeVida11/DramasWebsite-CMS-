@@ -1,52 +1,242 @@
 {
   "cycle": "",
   "assignments": [
-    { "dramaId": "everything", "roleId": "everything-dios", "participantIds": [] },
-    { "dramaId": "everything", "roleId": "everything-principal", "participantIds": [] },
-    { "dramaId": "everything", "roleId": "everything-enamorado", "participantIds": [] },
-    { "dramaId": "everything", "roleId": "everything-dinero", "participantIds": [] },
-    { "dramaId": "everything", "roleId": "everything-borrachita", "participantIds": [] },
-    { "dramaId": "everything", "roleId": "everything-modelo", "participantIds": [] },
-    { "dramaId": "everything", "roleId": "everything-satanas", "participantIds": [] },
-    { "dramaId": "me-amas-tanto", "roleId": "me-amas-principal", "participantIds": [] },
-    { "dramaId": "me-amas-tanto", "roleId": "me-amas-amigo", "participantIds": [] },
-    { "dramaId": "heridas", "roleId": "heridas-voz-lety", "participantIds": [] },
-    { "dramaId": "heridas", "roleId": "heridas-voz-omar", "participantIds": [] },
-    { "dramaId": "heridas", "roleId": "heridas-voz-noemi", "participantIds": [] },
-    { "dramaId": "heridas", "roleId": "heridas-voz-jenny", "participantIds": [] },
-    { "dramaId": "heridas", "roleId": "heridas-voz-ricardo", "participantIds": [] },
-    { "dramaId": "heridas", "roleId": "heridas-dios", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-principal", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-padres", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-amiga", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-enamorado", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-novia", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-telefono", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-tiempo", "participantIds": [] },
-    { "dramaId": "buen-buen-padre", "roleId": "buen-padre-destruye-rosa", "participantIds": [] },
-    { "dramaId": "liberame", "roleId": "liberame-principal", "participantIds": [] },
-    { "dramaId": "liberame", "roleId": "liberame-dios", "participantIds": [] },
-    { "dramaId": "liberame", "roleId": "liberame-satanas", "participantIds": [] },
-    { "dramaId": "liberame", "roleId": "liberame-demonios", "participantIds": [] },
-    { "dramaId": "la-semilla-del-odio", "roleId": "semilla-padre", "participantIds": [] },
-    { "dramaId": "la-semilla-del-odio", "roleId": "semilla-hijo", "participantIds": [] },
-    { "dramaId": "la-semilla-del-odio", "roleId": "semilla-hijo-mayor", "participantIds": [] },
-    { "dramaId": "la-semilla-del-odio", "roleId": "semilla-narradora", "participantIds": [] },
-    { "dramaId": "pozole", "roleId": "pozole-esposa", "participantIds": [] },
-    { "dramaId": "pozole", "roleId": "pozole-esposo", "participantIds": [] },
-    { "dramaId": "pozole", "roleId": "pozole-hijo", "participantIds": [] },
-    { "dramaId": "el-rey-te-mando-a-llamar", "roleId": "el-rey-mefiboset", "participantIds": [] },
-    { "dramaId": "el-rey-te-mando-a-llamar", "roleId": "el-rey-rey-david", "participantIds": [] },
-    { "dramaId": "el-rey-te-mando-a-llamar", "roleId": "el-rey-siba", "participantIds": [] },
-    { "dramaId": "el-rey-te-mando-a-llamar", "roleId": "el-rey-guardaespaldas", "participantIds": [] },
-    { "dramaId": "el-rey-te-mando-a-llamar", "roleId": "el-rey-damas", "participantIds": [] },
-    { "dramaId": "el-esclavo", "roleId": "el-esclavo-principal", "participantIds": [] },
-    { "dramaId": "el-esclavo", "roleId": "el-esclavo-comprador", "participantIds": [] },
-    { "dramaId": "el-esclavo", "roleId": "el-esclavo-vendedor", "participantIds": [] },
-    { "dramaId": "el-esclavo", "roleId": "el-esclavo-guardaespaldas", "participantIds": [] },
-    { "dramaId": "el-esclavo", "roleId": "el-esclavo-narradora", "participantIds": [] },
-    { "dramaId": "yo-tengo-un-nuevo-amor", "roleId": "nuevo-amor-dios", "participantIds": [] },
-    { "dramaId": "yo-tengo-un-nuevo-amor", "roleId": "nuevo-amor-principales", "participantIds": [] },
-    { "dramaId": "moving-forward", "roleId": "moving-principales", "participantIds": [] }
+    {
+      "dramaId": "everything",
+      "roleId": "everything-dios",
+      "participantIds": [
+        "participante-001"
+      ]
+    },
+    {
+      "dramaId": "everything",
+      "roleId": "everything-principal",
+      "participantIds": []
+    },
+    {
+      "dramaId": "everything",
+      "roleId": "everything-enamorado",
+      "participantIds": []
+    },
+    {
+      "dramaId": "everything",
+      "roleId": "everything-dinero",
+      "participantIds": []
+    },
+    {
+      "dramaId": "everything",
+      "roleId": "everything-borrachita",
+      "participantIds": []
+    },
+    {
+      "dramaId": "everything",
+      "roleId": "everything-modelo",
+      "participantIds": []
+    },
+    {
+      "dramaId": "everything",
+      "roleId": "everything-satanas",
+      "participantIds": []
+    },
+    {
+      "dramaId": "me-amas-tanto",
+      "roleId": "me-amas-principal",
+      "participantIds": []
+    },
+    {
+      "dramaId": "me-amas-tanto",
+      "roleId": "me-amas-amigo",
+      "participantIds": []
+    },
+    {
+      "dramaId": "heridas",
+      "roleId": "heridas-voz-lety",
+      "participantIds": []
+    },
+    {
+      "dramaId": "heridas",
+      "roleId": "heridas-voz-omar",
+      "participantIds": []
+    },
+    {
+      "dramaId": "heridas",
+      "roleId": "heridas-voz-noemi",
+      "participantIds": []
+    },
+    {
+      "dramaId": "heridas",
+      "roleId": "heridas-voz-jenny",
+      "participantIds": []
+    },
+    {
+      "dramaId": "heridas",
+      "roleId": "heridas-voz-ricardo",
+      "participantIds": []
+    },
+    {
+      "dramaId": "heridas",
+      "roleId": "heridas-dios",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-principal",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-padres",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-amiga",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-enamorado",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-novia",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-telefono",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-tiempo",
+      "participantIds": []
+    },
+    {
+      "dramaId": "buen-buen-padre",
+      "roleId": "buen-padre-destruye-rosa",
+      "participantIds": []
+    },
+    {
+      "dramaId": "liberame",
+      "roleId": "liberame-principal",
+      "participantIds": []
+    },
+    {
+      "dramaId": "liberame",
+      "roleId": "liberame-dios",
+      "participantIds": []
+    },
+    {
+      "dramaId": "liberame",
+      "roleId": "liberame-satanas",
+      "participantIds": []
+    },
+    {
+      "dramaId": "liberame",
+      "roleId": "liberame-demonios",
+      "participantIds": []
+    },
+    {
+      "dramaId": "la-semilla-del-odio",
+      "roleId": "semilla-padre",
+      "participantIds": []
+    },
+    {
+      "dramaId": "la-semilla-del-odio",
+      "roleId": "semilla-hijo",
+      "participantIds": []
+    },
+    {
+      "dramaId": "la-semilla-del-odio",
+      "roleId": "semilla-hijo-mayor",
+      "participantIds": []
+    },
+    {
+      "dramaId": "la-semilla-del-odio",
+      "roleId": "semilla-narradora",
+      "participantIds": []
+    },
+    {
+      "dramaId": "pozole",
+      "roleId": "pozole-esposa",
+      "participantIds": []
+    },
+    {
+      "dramaId": "pozole",
+      "roleId": "pozole-esposo",
+      "participantIds": []
+    },
+    {
+      "dramaId": "pozole",
+      "roleId": "pozole-hijo",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-rey-te-mando-a-llamar",
+      "roleId": "el-rey-mefiboset",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-rey-te-mando-a-llamar",
+      "roleId": "el-rey-rey-david",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-rey-te-mando-a-llamar",
+      "roleId": "el-rey-siba",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-rey-te-mando-a-llamar",
+      "roleId": "el-rey-guardaespaldas",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-rey-te-mando-a-llamar",
+      "roleId": "el-rey-damas",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-esclavo",
+      "roleId": "el-esclavo-principal",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-esclavo",
+      "roleId": "el-esclavo-comprador",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-esclavo",
+      "roleId": "el-esclavo-vendedor",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-esclavo",
+      "roleId": "el-esclavo-guardaespaldas",
+      "participantIds": []
+    },
+    {
+      "dramaId": "el-esclavo",
+      "roleId": "el-esclavo-narradora",
+      "participantIds": []
+    },
+    {
+      "dramaId": "yo-tengo-un-nuevo-amor",
+      "roleId": "nuevo-amor-dios",
+      "participantIds": []
+    },
+    {
+      "dramaId": "yo-tengo-un-nuevo-amor",
+      "roleId": "nuevo-amor-principales",
+      "participantIds": []
+    },
+    {
+      "dramaId": "moving-forward",
+      "roleId": "moving-principales",
+      "participantIds": []
+    }
   ]
 }
