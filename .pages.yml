@@ -43,7 +43,7 @@ content:
               - name: video
                 label: Video MP4
                 type: file
-                description: Debe ser menor de 10 MB, sin audio y con compresión web.
+                description: "Debe ser menor de 10 MB, sin audio y con compresión web."
               - name: poster
                 label: Foto de respaldo
                 type: image
@@ -86,7 +86,7 @@ content:
                 type: string
                 required: true
                 pattern: "^[a-z0-9-]+$"
-                description: No cambies este ID después de crear relaciones.
+                description: "No cambies este ID después de crear relaciones."
               - name: title
                 label: Título
                 type: string
@@ -123,7 +123,7 @@ content:
               - name: dramaId
                 label: ID del drama
                 type: string
-                description: Copia el ID desde el archivo Dramas.
+                description: "Copia el ID desde el archivo Dramas."
               - name: entries
                 label: Tarjetas de vestuario
                 type: object
@@ -135,7 +135,7 @@ content:
                   - name: appliesTo
                     label: Aplica a
                     type: string
-                    description: Escribe el nombre exacto del papel o un grupo: Mujeres, Varones o Todos.
+                    description: "Escribe el nombre exacto del papel o un grupo: Mujeres, Varones o Todos."
                   - name: description
                     label: Descripción
                     type: text
@@ -184,7 +184,7 @@ content:
               - name: time
                 label: Hora
                 type: string
-                description: Formato 24 horas, por ejemplo 18:30.
+                description: "Formato 24 horas, por ejemplo 18:30."
                 pattern: "^$|^([01][0-9]|2[0-3]):[0-5][0-9]$"
               - name: place
                 label: Lugar
@@ -196,7 +196,7 @@ content:
                 label: IDs de dramas, en orden
                 type: string
                 list: true
-                description: Copia los IDs desde el archivo Dramas.
+                description: "Copia los IDs desde el archivo Dramas."
 
   - name: cast
     label: Reparto y diálogos
@@ -221,7 +221,7 @@ content:
                 type: string
                 required: true
                 pattern: "^[a-z0-9-]+$"
-                description: Identificador único. No lo cambies si ya está en el reparto.
+                description: "Identificador único. No lo cambies si ya está en el reparto."
               - name: name
                 label: Nombre
                 type: string
@@ -245,7 +245,7 @@ content:
                 type: string
                 required: true
                 pattern: "^[a-z0-9-]+$"
-                description: No cambies este ID cuando ya aparezca en reparto o diálogos.
+                description: "No cambies este ID cuando ya aparezca en reparto o diálogos."
               - name: dramaId
                 label: ID del drama
                 type: string
@@ -271,7 +271,7 @@ content:
           - name: cycle
             label: Ciclo
             type: string
-            description: Nombre o fechas del ciclo actual.
+            description: "Nombre o fechas del ciclo actual."
           - name: assignments
             label: Asignaciones
             type: object
@@ -292,7 +292,7 @@ content:
                 label: IDs por espacio
                 type: string
                 list: true
-                description: El primer elemento corresponde al Participante 1 del papel, el segundo al 2, etc. Deja una cadena vacía para conservar un espacio sin asignar.
+                description: "El primer elemento corresponde al Participante 1 del papel, el segundo al 2, etc. Deja una cadena vacía para conservar un espacio sin asignar."
 
       - name: dialogues
         label: Diálogos
@@ -331,16 +331,16 @@ content:
                   - name: roleId
                     label: ID del papel
                     type: string
-                    description: Déjalo vacío para una acotación.
+                    description: "Déjalo vacío para una acotación."
                   - name: roleIds
                     label: IDs de papeles del bloque conjunto
                     type: string
                     list: true
-                    description: Úsalo solo cuando intervienen varios papeles, por ejemplo Todos juntos.
+                    description: "Úsalo solo cuando intervienen varios papeles, por ejemplo Todos juntos."
                   - name: text
                     label: Texto o acotación
                     type: text
-                    description: Usa marcadores como {papel:heridas-guardia}.
+                    description: "Usa marcadores como {papel:heridas-guardia}."
 
 settings:
   content:
