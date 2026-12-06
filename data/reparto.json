@@ -148,7 +148,9 @@
     {
       "dramaId": "la-semilla-del-odio",
       "roleId": "semilla-hijo",
-      "participantIds": []
+      "participantIds": [
+        "participante-001"
+      ]
     },
     {
       "dramaId": "la-semilla-del-odio",
