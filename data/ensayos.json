@@ -5,11 +5,13 @@
       "id": "ensayo-lunes",
       "day": "monday",
       "label": "LUNES",
-      "date": "",
-      "time": "",
-      "place": "",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "place": "iglesia",
       "note": "",
-      "dramaIds": []
+      "dramaIds": [
+        "Heridas"
+      ]
     },
     {
       "id": "ensayo-miercoles",
