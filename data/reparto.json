@@ -56,7 +56,9 @@
     {
       "dramaId": "heridas",
       "roleId": "heridas-voz-omar",
-      "participantIds": []
+      "participantIds": [
+        "participante-001"
+      ]
     },
     {
       "dramaId": "heridas",
