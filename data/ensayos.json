@@ -1,0 +1,25 @@
+{
+  "timeZone": "America/Chicago",
+  "rehearsals": [
+    {
+      "id": "ensayo-lunes",
+      "day": "monday",
+      "label": "LUNES",
+      "date": "",
+      "time": "",
+      "place": "",
+      "note": "",
+      "dramaIds": []
+    },
+    {
+      "id": "ensayo-miercoles",
+      "day": "wednesday",
+      "label": "MIÉRCOLES",
+      "date": "",
+      "time": "",
+      "place": "",
+      "note": "",
+      "dramaIds": []
+    }
+  ]
+}

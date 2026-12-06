@@ -1,0 +1,60 @@
+{
+  "rules": [
+    "Sin joyas ni maquillaje.",
+    "Camisas blanca y negra de manga larga, simples, sin palabras y no transparentes.",
+    "Mujeres: sin crop top; maxi falda negra con mallas.",
+    "Varones: pantalones sin roturas."
+  ],
+  "dramaWardrobe": [
+    { "dramaId": "everything", "entries": [
+      { "appliesTo": "Dios", "description": "Usar la bata blanca." },
+      { "appliesTo": "Enamorado", "description": "Un vestuario coqueto." },
+      { "appliesTo": "Dinero", "description": "Un vestuario que te haga ver rico (han usado reloj, joyas, saco, etc.)." },
+      { "appliesTo": "Borrachita", "description": "Un vestuario que usaste en un antro, barra, etc. (han usado despeinados, desmaquilladas, ropa rota)." },
+      { "appliesTo": "Modelo", "description": "Un vestuario que te haga ver coqueta (han usado heels, vestidos pegados, brillo, etc.)." },
+      { "appliesTo": "Satanás", "description": "Usar el vestuario de diablo." },
+      { "appliesTo": "Principal", "description": "Usa el vestuario general." }
+    ] },
+    { "dramaId": "me-amas-tanto", "entries": [
+      { "appliesTo": "Todos", "description": "De acuerdo con tu personaje." }
+    ] },
+    { "dramaId": "heridas", "entries": [
+      { "appliesTo": "Mujeres", "description": "Camisa de manga larga blanca y maxi falda negra." },
+      { "appliesTo": "Varones", "description": "Camisa de manga larga blanca y pantalón negro u oscuro (no debe estar roto)." }
+    ] },
+    { "dramaId": "buen-buen-padre", "entries": [
+      { "appliesTo": "Mujeres", "description": "Camisa de manga larga negra y maxi falda negra." },
+      { "appliesTo": "Varones", "description": "Camisa de manga larga negra y pantalón negro u oscuro (no debe estar roto)." },
+      { "appliesTo": "Tiempo", "description": "Llevar un reloj." },
+      { "appliesTo": "Teléfono", "description": "Llevar un teléfono." },
+      { "appliesTo": "Todos", "description": "Llevar los accesorios de cada personaje." }
+    ] },
+    { "dramaId": "liberame", "entries": [
+      { "appliesTo": "Todos", "description": "El vestuario ya está en la iglesia." }
+    ] },
+    { "dramaId": "la-semilla-del-odio", "entries": [
+      { "appliesTo": "Todos", "description": "De acuerdo con su personaje." },
+      { "appliesTo": "Hijo", "description": "Vestuario que se parezca a alguien que es niño." },
+      { "appliesTo": "Hijo mayor", "description": "Usualmente se visten como cholo, hijo rebelde." }
+    ] },
+    { "dramaId": "pozole", "entries": [
+      { "appliesTo": "Esposa", "description": "Vestuario de una mamá cocinando; usar un mandil." },
+      { "appliesTo": "Esposo", "description": "Vestuario de un padre que apenas llegó del trabajo." },
+      { "appliesTo": "Hijo", "description": "Llevar una mochila y vestirse como si apenas regresó de clases." }
+    ] },
+    { "dramaId": "el-rey-te-mando-a-llamar", "entries": [
+      { "appliesTo": "Todos", "description": "El vestuario ya está en la iglesia." }
+    ] },
+    { "dramaId": "el-esclavo", "entries": [
+      { "appliesTo": "Todos", "description": "El vestuario ya está en la iglesia." }
+    ] },
+    { "dramaId": "yo-tengo-un-nuevo-amor", "entries": [
+      { "appliesTo": "Mujeres", "description": "Camisa de manga larga blanca y maxi falda negra." },
+      { "appliesTo": "Varones", "description": "Camisa de manga larga blanca y pantalón negro o jean oscuro." }
+    ] },
+    { "dramaId": "moving-forward", "entries": [
+      { "appliesTo": "Mujeres", "description": "Camisa de manga larga blanca y maxi falda negra." },
+      { "appliesTo": "Varones", "description": "Camisa de manga larga blanca y pantalón negro o jean oscuro." }
+    ] }
+  ]
+}

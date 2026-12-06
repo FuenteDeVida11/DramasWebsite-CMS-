@@ -1,0 +1,81 @@
+{
+  "dramas": [
+    {
+      "id": "everything",
+      "title": "Everything",
+      "order": 1,
+      "youtubeUrl": "https://youtu.be/Augb6-DdH0k?si=8pQX5cm5uWyR9B4R",
+      "summary": ""
+    },
+    {
+      "id": "me-amas-tanto",
+      "title": "Me Amas Tanto",
+      "order": 2,
+      "youtubeUrl": "https://youtu.be/sGNjitAKjAI?si=mb7vSeFSPZRWwSDx",
+      "summary": ""
+    },
+    {
+      "id": "heridas",
+      "title": "Heridas",
+      "order": 3,
+      "youtubeUrl": "https://youtu.be/zmn1YwgP2yw?si=rogIUDBR3V5zr_o5",
+      "summary": ""
+    },
+    {
+      "id": "buen-buen-padre",
+      "title": "Buen Buen Padre",
+      "order": 4,
+      "youtubeUrl": "https://youtu.be/JNc3hpQ3lSk?si=jhOemQFB8JRxWcTN",
+      "summary": ""
+    },
+    {
+      "id": "liberame",
+      "title": "Libérame",
+      "order": 5,
+      "youtubeUrl": "https://youtu.be/_jAkRgAEVmY?si=_wW8aKVGe7E9rWZG",
+      "summary": ""
+    },
+    {
+      "id": "la-semilla-del-odio",
+      "title": "La Semilla del Odio",
+      "order": 6,
+      "youtubeUrl": "https://youtu.be/KIXwa_icQp4?si=ZB4EX1yTKaCP8ZJ-",
+      "summary": ""
+    },
+    {
+      "id": "pozole",
+      "title": "Pozole",
+      "order": 7,
+      "youtubeUrl": "https://youtu.be/6N4KGzk343A?si=jtmIQq9ZQ3kw3d3x",
+      "summary": ""
+    },
+    {
+      "id": "el-rey-te-mando-a-llamar",
+      "title": "El Rey Te Mandó a Llamar",
+      "order": 8,
+      "youtubeUrl": "https://youtu.be/djfdeSlf1fI?si=CsxTBftK3S5qgTzT",
+      "summary": ""
+    },
+    {
+      "id": "el-esclavo",
+      "title": "El Esclavo",
+      "order": 9,
+      "youtubeUrl": "https://youtu.be/o0-U3VTuOgY?si=PcSzGjcFx4-aatfC",
+      "summary": ""
+    },
+    {
+      "id": "yo-tengo-un-nuevo-amor",
+      "title": "Yo Tengo un Nuevo Amor",
+      "order": 10,
+      "youtubeUrl": "https://youtu.be/i4EpaRaGayo?si=3g82vQelMTkVmR_l",
+      "summary": ""
+    },
+    {
+      "id": "moving-forward",
+      "title": "Moving Forward",
+      "order": 11,
+      "youtubeUrl": "https://youtu.be/s6Nu3GYtPeI?si=vIiopMrAJUVMz5TV",
+      "summary": ""
+    }
+  ]
+}

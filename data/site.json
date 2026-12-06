@@ -1,0 +1,18 @@
+{
+  "eventName": "Rescate",
+  "title": "Rescate",
+  "subtitle": "Ministerio de Dramas de Fuente de Vida",
+  "intro": "Ensayos, dramas y vestuario del Ministerio de Dramas. El Rescate se realiza cada cuatro meses.",
+  "hero": {
+    "type": "video",
+    "video": "assets/video/rescate-header.mp4",
+    "poster": "assets/images/templo.webp",
+    "image": "assets/images/templo.webp"
+  },
+  "church": {
+    "name": "Fuente de Vida",
+    "address": "3939 Lien Rd, Madison, WI 53704",
+    "phone": "+1 (608) 217-6835",
+    "website": "https://fuentedevidawi.com/"
+  }
+}

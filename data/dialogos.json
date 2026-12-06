@@ -1,0 +1,295 @@
+{
+  "dialogues": [
+    {
+      "id": "heridas-dialogo-01",
+      "dramaId": "heridas",
+      "blocks": [
+        {
+          "id": "heridas-001",
+          "roleId": "heridas-voz-lety",
+          "text": "Yo soy aquella niña.\nYo pensé que el amor de aquel hombre era verdad.\nAl poco tiempo él me alejó de mis amigos, de mi familia.\nYo pensaba que ellos no aceptaban nuestra relación,\nporque no querían mi felicidad.\nYo le entregué a él lo más precioso de mí,\nhasta el día que descubrí\nque no era el gran amor de su vida.\nYo era apenas una más de tres más que tenía."
+        },
+        {
+          "id": "heridas-002",
+          "roleId": "heridas-voz-omar",
+          "text": "Yo soy aquel niño.\nYo crecí sin el amor de un padre.\nAh, cómo me hizo falta un hombre amigo,\nalguien importante, que pudiese enseñarme a dónde ir o qué hacer,\nalguien que estuviese ahí por mí.\nMe sentía abandonado,\nrechazado,\nsin valor,\nsin fuerzas."
+        },
+        {
+          "id": "heridas-003",
+          "roleId": "heridas-voz-noemi",
+          "text": "¿Por qué, por qué conmigo?\nYo era tan pequeña.\n¿Por qué él me tocó así?\nYo me sentía tan sucia,\ntan despreciable, indigna,\ntan usada. Oh Dios, ¿dónde estaba Dios cuando aconteció eso conmigo?"
+        },
+        {
+          "id": "heridas-004",
+          "roleId": "heridas-voz-jenny",
+          "text": "Yo soy aquella mujer.\nMe acuerdo en el día que el médico me dice: «Te quedan apenas tres meses de vida».\nY ahora, mis sueños, todo lo que yo construí,\n¿qué hice para merecer todo esto?"
+        },
+        {
+          "id": "heridas-005",
+          "roleId": "heridas-voz-ricardo",
+          "text": "Yo soy aquel hombre,\nmuy religioso.\nPara mí todo tenía que estar perfecto.\nEn mi casa todos tenían que andar alineados. Yo era muy rígido conmigo mismo\ny, principalmente, con los demás.\nHasta que un día yo caí, yo caí."
+        },
+        {
+          "id": "heridas-006",
+          "roleId": "heridas-voz-lety",
+          "text": "Dios, ¿dónde estás?"
+        },
+        {
+          "id": "heridas-007",
+          "roleId": "heridas-voz-omar",
+          "text": "El Señor me estará oyendo."
+        },
+        {
+          "id": "heridas-008",
+          "roleId": "heridas-voz-noemi",
+          "text": "El Señor me estará escuchando."
+        },
+        {
+          "id": "heridas-009",
+          "roleId": "heridas-voz-ricardo",
+          "text": "¿Será que el Señor me puede restaurar?"
+        },
+        {
+          "id": "heridas-010",
+          "roleId": "heridas-voz-jenny",
+          "text": "Podrá pegar los pedazos de mi vida y hacerme de nuevo."
+        },
+        {
+          "id": "heridas-011",
+          "roleId": "heridas-voz-omar",
+          "text": "Yo me arrepiento, Señor."
+        },
+        {
+          "id": "heridas-012",
+          "roleId": "heridas-voz-lety",
+          "text": "Perdón, Señor."
+        },
+        {
+          "id": "heridas-013",
+          "roleId": "heridas-voz-omar",
+          "text": "Perdón, Señor."
+        },
+        {
+          "id": "heridas-014",
+          "roleId": "heridas-voz-lety",
+          "text": "Perdón, Señor."
+        },
+        {
+          "id": "heridas-015",
+          "roleId": "heridas-voz-noemi",
+          "text": "¿Será que el Señor puede ser mi papá?"
+        },
+        {
+          "id": "heridas-016",
+          "roleId": "heridas-voz-ricardo",
+          "text": "Yo necesito un pacto de amor."
+        },
+        {
+          "id": "heridas-017",
+          "roleId": "heridas-voz-jenny",
+          "text": "¡Cuídame, Señor, cúrame, Señor, cúrame, Señor!"
+        },
+        {
+          "id": "heridas-018",
+          "roleId": "heridas-voz-omar",
+          "text": "Ayúdame."
+        },
+        {
+          "id": "heridas-019",
+          "roleId": "heridas-voz-noemi",
+          "text": "Cúrame."
+        },
+        {
+          "id": "heridas-020",
+          "roleId": "heridas-voz-omar",
+          "text": "¿Será que el Señor me puede tocar y lavar mi corazón?"
+        },
+        {
+          "id": "heridas-021",
+          "roleId": "heridas-voz-lety",
+          "text": "Cura mis emociones y restáurame completamente."
+        },
+        {
+          "id": "heridas-022",
+          "roleIds": [
+            "heridas-voz-lety",
+            "heridas-voz-omar",
+            "heridas-voz-noemi",
+            "heridas-voz-jenny",
+            "heridas-voz-ricardo"
+          ],
+          "roleId": null,
+          "text": "Yo me rindo a ti, Señor."
+        }
+      ]
+    },
+    {
+      "id": "la-semilla-del-odio-dialogo",
+      "dramaId": "la-semilla-del-odio",
+      "blocks": [
+        {
+          "id": "la-semilla-001",
+          "roleId": "semilla-narradora",
+          "text": "Usualmente las personas no se dan cuenta o toman en cuenta que todo lo que siembran,\ntarde que temprano, eso lo cosechan. Que todos los errores que cometemos en la vida,\ntarde o temprano tienen sus consecuencias."
+        },
+        {
+          "id": "la-semilla-002",
+          "roleId": "semilla-narradora",
+          "text": "No hay pecado en lo oculto que no salga a la luz. ¡Siempre! ¡Siempre! Tú cobrarás un\nalto precio… Quizás hasta la misma vida."
+        },
+        {
+          "id": "la-semilla-003",
+          "roleId": "semilla-narradora",
+          "text": "Han pasado ya veinte años y el que era un niño ahora se ha convertido en un hombre. El\nodio que fue sembrado en su niñez ahora ha marcado su alma y ha generado un dolor\nprofundo por el rencor que ha guardado su corazón por causa del maltrato de su padre."
+        }
+      ]
+    },
+    {
+      "id": "el-rey-te-mando-a-llamar-dialogo",
+      "dramaId": "el-rey-te-mando-a-llamar",
+      "blocks": [
+        {
+          "id": "el-rey-001",
+          "roleId": "el-rey-mefiboset",
+          "text": "Porque estoy de esta manera.\n¿Qué hice para merecer esto?\n¿Cuál fue mi error para estar así?\nYo recuerdo que mi vida no era así, de esta manera.\nYo recuerdo que todo era diferente.\nMe acuerdo que en la casa del rey había de todo,\npero de la noche a la mañana todo ha cambiado.\n¡Qué pasó! ¡En qué fallé! Si yo no pedí nacer.\nSi todo esto pasara, si solamente fuera un sueño\ny que esta pesadilla no fuera real."
+        },
+        {
+          "id": "el-rey-002",
+          "roleId": null,
+          "text": "Música empieza."
+        },
+        {
+          "id": "el-rey-003",
+          "roleId": "el-rey-rey-david",
+          "text": "David llamó a Siba y le preguntó:\n¿Hay alguien de la casa de Saúl que pueda ayudar?\nRecordándome del pacto que hice con mi amigo Jonathan,\nquiero hacer misericordia, honrando su amistad."
+        },
+        {
+          "id": "el-rey-004",
+          "roleId": "el-rey-siba",
+          "text": "Y Siba le respondió:\n¡Ah! Existe uno, mi señor, que habita en Lodebar, tierra de tristeza y dolor,\ndonde reina la maldad, la miseria es realidad.\nEs una tierra sin sueños, señor, lugar de pavor."
+        },
+        {
+          "id": "el-rey-005",
+          "roleId": "el-rey-rey-david",
+          "text": "David pregunta a Siba: Háblame más de este hombre, por favor. Ya díganme su nombre."
+        },
+        {
+          "id": "el-rey-006",
+          "roleId": "el-rey-siba",
+          "text": "Señor, se llama Mefiboset, mas él no puede andar.\nEs inválido, señor, no se puede ni arrastrar."
+        },
+        {
+          "id": "el-rey-007",
+          "roleId": "el-rey-rey-david",
+          "text": "Manda llamar a este hombre que con él yo quiero hablar.\nDile a Mefiboset que el Rey lo mandó a llamar.\nLo que era tuyo te devolveré, voy a restituir lo que la vida te robó.\nEl último en la casa de Saúl ya no será más aquel a quien nadie le da valor.\nVas a vivir en la Casa del Rey.\nVas a comer en la Mesa del Rey.\nVas a vestir las Ropas del Rey.\nVas a sentarte al lado del Rey.\nLa miseria nunca más conocerás.\nUn adiós a Lodebar tú vas a dar.\nTu vida nunca más será igual.\nEl Rey te mandó a llamar."
+        },
+        {
+          "id": "el-rey-008",
+          "roleId": null,
+          "text": "(Los guardaespaldas van por Mefiboset y Siba los acompaña.)"
+        },
+        {
+          "id": "el-rey-009",
+          "roleId": "el-rey-siba",
+          "text": "El Rey te manda a llamar en esta hora,\ny escucha bien lo que Él quiere decirte en este momento.\nLo que era tuyo te devolveré, voy a restituir lo que la vida te robó.\nEl último en la casa de Saúl ya no será más aquel a quien nadie le da valor.\nVas a vivir en la Casa del Rey.\nVas a comer en la Mesa del Rey.\nVas a vestir las Ropas del Rey.\nVas a sentarte al lado del Rey.\nLa miseria nunca más conocerás.\nUn adiós a Lodebar tú vas a dar.\nTu vida nunca más será igual.\nEl Rey te mandó a llamar."
+        },
+        {
+          "id": "el-rey-010",
+          "roleId": "el-rey-siba",
+          "text": "El rey quiere restaurar en este momento toda tu vida,\ndevolviéndote lo que el enemigo te robó.\nTu hogar, tu familia, tu salud.\nEscucha lo que el Rey quiere decirte hoy."
+        },
+        {
+          "id": "el-rey-011",
+          "roleId": null,
+          "text": "(Todos los demás acompañamos en cantar.)"
+        },
+        {
+          "id": "el-rey-012",
+          "roleId": "el-rey-rey-david",
+          "text": "Lo que era tuyo te devolveré, voy a restituir lo que la vida te robó.\nEl último en la casa de Saúl ya no será más aquel a quien nadie le da valor.\nVas a vivir en la Casa del Rey.\nVas a comer en la Mesa del Rey.\nVas a vestir las Ropas del Rey.\nVas a sentarte al lado del Rey.\nLa miseria nunca más conocerás.\nUn adiós a Lodebar tú vas a dar.\nTu vida nunca más será igual.\nEl Rey te mandó a llamar.\nEl Rey te mandó a llamar."
+        },
+        {
+          "id": "el-rey-013",
+          "roleId": null,
+          "text": "(Todo lo que el enemigo te robó hoy Él te lo devuelve al ciento por uno.)"
+        }
+      ]
+    },
+    {
+      "id": "el-esclavo-dialogo",
+      "dramaId": "el-esclavo",
+      "blocks": [
+        {
+          "id": "el-esclavo-001",
+          "roleId": "el-esclavo-guardaespaldas",
+          "text": "Suelten el ancla."
+        },
+        {
+          "id": "el-esclavo-002",
+          "roleId": null,
+          "text": "(Suelten el ancla.)"
+        },
+        {
+          "id": "el-esclavo-003",
+          "roleId": "el-esclavo-guardaespaldas",
+          "text": "Recojan las velas."
+        },
+        {
+          "id": "el-esclavo-004",
+          "roleId": null,
+          "text": "(Recojan las velas.)"
+        },
+        {
+          "id": "el-esclavo-005",
+          "roleId": "el-esclavo-narradora",
+          "text": "Llegó a puerto el galeón, barco negrero que vendía esclavos.\nLos grandes señores de piel blanca llegaban a comprar los esclavos que iban a utilizar.\nEsclavos que trabajaban duro, bajo el candente verano y el crudo invierno.\nSin salario ni paga, desde el anochecer hasta el alba. Solo trabajando, a golpes duros del verdugo. Muchos curiosos entran al barco, que desde África lejana llegó esta tarde.\nSe hablaban entre los presentes de un esclavo.\nUn esclavo rebelde y necio, ¡que con loca furia gritaba!"
+        },
+        {
+          "id": "el-esclavo-006",
+          "roleId": "el-esclavo-principal",
+          "text": "¡Que nadie me compre! ¡Que nadie valore mi precio!\nPorque prefiero mil veces la muerte antes de ser esclavo destinado a tal suerte.\n¡Que nadie me compre! ¡Que nadie valore mi precio!"
+        },
+        {
+          "id": "el-esclavo-007",
+          "roleId": "el-esclavo-narradora",
+          "text": "Y, según cuentan aquellos, lo compró un misionero cristiano\nque predicaba en el pueblo.\nPero aquel esclavo gritaba."
+        },
+        {
+          "id": "el-esclavo-008",
+          "roleId": "el-esclavo-principal",
+          "text": "¡Por qué me compraste! ¡Por qué me compraste!\n¡Anda, azótame! Azótame hasta la muerte.\nDame la muerte, dame la muerte.\nEs que el látigo es menos fuerte.\nEs que ni siquiera muriendo me voy a librar de esta horrible suerte.\n¡Por qué me compraste! ¡Por qué me compraste! ¡Por qué!\n¡Por qué me compraste! ¡Por qué!"
+        },
+        {
+          "id": "el-esclavo-009",
+          "roleId": "el-esclavo-narradora",
+          "text": "Y, según cuentan aquellos, aquel misionero cristiano miró al esclavo.\nTenía todavía el contrato de venta en sus manos y, con honda melancolía, le dijo."
+        },
+        {
+          "id": "el-esclavo-010",
+          "roleId": "el-esclavo-comprador",
+          "text": "¿Por qué me hablas de muerte? ¿Por qué me ofendes?\nTambién una vez fui esclavo y, al mirar tus cadenas,\nrecordé las mías y quise comprar tu vida como alguien compró la mía.\nY ahora soy libre, libre del pecado y libre de la muerte, pero anda, amigo,\ntoma tu contrato y vete.\nVete si eso es lo que quieres, pero olvida ya tus penas porque ya eres libre,\nolvida tus cadenas porque eres libre."
+        },
+        {
+          "id": "el-esclavo-011",
+          "roleId": "el-esclavo-narradora",
+          "text": "Y aquel esclavo, sin creer lo que estaba oyendo, se postró de rodillas\ny las lágrimas se hicieron presentes ante los ojos asombrados de todos\nlos concurrentes."
+        },
+        {
+          "id": "el-esclavo-012",
+          "roleId": "el-esclavo-principal",
+          "text": "Señor, Señor, ahora yo no quiero irme.\nSeñor, yo quiero ser tu amigo.\nSeñor, yo quiero ser tu esclavo."
+        },
+        {
+          "id": "el-esclavo-013",
+          "roleId": "el-esclavo-narradora",
+          "text": "Cuántas veces nosotros, al vernos libres del pecado, libres de la muerte,\ncon lágrimas en nuestros ojos, a nuestro Salvador decimos:"
+        },
+        {
+          "id": "el-esclavo-014",
+          "roleId": "el-esclavo-principal",
+          "text": "Señor, yo quiero ser tu amigo.\n¡Señor, yo quiero ser tu esclavo!"
+        }
+      ]
+    }
+  ]
+}
