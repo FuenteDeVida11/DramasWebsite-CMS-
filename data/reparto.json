@@ -11,7 +11,9 @@
     {
       "dramaId": "everything",
       "roleId": "everything-principal",
-      "participantIds": []
+      "participantIds": [
+        "participante-006"
+      ]
     },
     {
       "dramaId": "everything",
